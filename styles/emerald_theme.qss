@@ -1,0 +1,332 @@
+/* ============================================================
+   EMERALD CYBER THEME — ROV Dashboard QSS
+   Primary: #34d399 | Background: #080f0d | Card: #0d1a16
+   ============================================================ */
+
+/* ── Global ── */
+* {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #d1fae5;
+    selection-background-color: #34d399;
+    selection-color: #080f0d;
+}
+
+QMainWindow, QWidget#centralWidget {
+    background-color: #080f0d;
+}
+
+QWidget {
+    background-color: transparent;
+}
+
+/* ── Panel Cards ── */
+QFrame#panelCard {
+    background-color: #0d1a16;
+    border: 1px solid #1a3a2e;
+    border-radius: 12px;
+}
+
+QFrame#panelCard:hover {
+    border: 1px solid #34d399;
+}
+
+/* ── Top Bar ── */
+QFrame#topBar {
+    background-color: rgba(13, 26, 22, 0.92);
+    border-bottom: 1px solid #1a3a2e;
+    border-radius: 0px;
+}
+
+/* ── Labels ── */
+QLabel#teamLabel {
+    font-size: 13px;
+    font-weight: 700;
+    color: #34d399;
+    letter-spacing: 2px;
+}
+
+QLabel#uniLabel {
+    font-size: 11px;
+    color: #6b8f82;
+    letter-spacing: 1px;
+}
+
+QLabel#clockLabel {
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 13px;
+    font-weight: 600;
+    color: #34d399;
+    letter-spacing: 1px;
+}
+
+QLabel#panelTitle {
+    font-size: 12px;
+    font-weight: 700;
+    color: #34d399;
+    letter-spacing: 2px;
+}
+
+QLabel#panelSubTitle {
+    font-size: 10px;
+    color: #6b8f82;
+    letter-spacing: 1px;
+}
+
+QLabel#dataLabel {
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 11px;
+    color: #d1fae5;
+}
+
+QLabel#bigDataLabel {
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 32px;
+    font-weight: 700;
+    color: #34d399;
+}
+
+QLabel#unitLabel {
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 14px;
+    color: #6b8f82;
+}
+
+/* ── Buttons ── */
+QPushButton {
+    background-color: #122a22;
+    color: #34d399;
+    border: 1px solid #1a3a2e;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+QPushButton:hover {
+    background-color: #1a3a2e;
+    border: 1px solid #34d399;
+    color: #d1fae5;
+}
+
+QPushButton:pressed {
+    background-color: #34d399;
+    color: #080f0d;
+}
+
+QPushButton#dangerBtn {
+    background-color: #2a1220;
+    color: #fb7185;
+    border: 1px solid #3a1a2e;
+}
+
+QPushButton#dangerBtn:hover {
+    background-color: #3a1a2e;
+    border: 1px solid #fb7185;
+}
+
+QPushButton#primaryBtn {
+    background-color: #34d399;
+    color: #080f0d;
+    border: none;
+    font-weight: 700;
+}
+
+QPushButton#primaryBtn:hover {
+    background-color: #6ee7b7;
+}
+
+/* ── ComboBox ── */
+QComboBox {
+    background-color: #122a22;
+    color: #d1fae5;
+    border: 1px solid #1a3a2e;
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 11px;
+    min-height: 28px;
+}
+
+QComboBox:hover {
+    border: 1px solid #34d399;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox::down-arrow {
+    width: 10px;
+    height: 10px;
+    color: #34d399;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #0d1a16;
+    border: 1px solid #1a3a2e;
+    selection-background-color: #1a3a2e;
+    selection-color: #34d399;
+    outline: none;
+}
+
+/* ── Progress Bar (Altitude Gauge) ── */
+QProgressBar {
+    background-color: #122a22;
+    border: 1px solid #1a3a2e;
+    border-radius: 6px;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #6ee7b7,
+        stop:0.5 #34d399,
+        stop:1 #059669
+    );
+    border-radius: 5px;
+}
+
+QProgressBar#warningBar::chunk {
+    background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #fbbf24,
+        stop:1 #f59e0b
+    );
+    border-radius: 5px;
+}
+
+QProgressBar#dangerBar::chunk {
+    background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #fb7185,
+        stop:1 #e11d48
+    );
+    border-radius: 5px;
+}
+
+/* ── Scroll Bar ── */
+QScrollBar:vertical {
+    background: #0d1a16;
+    width: 6px;
+    border-radius: 3px;
+}
+
+QScrollBar::handle:vertical {
+    background: #1a3a2e;
+    border-radius: 3px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #34d399;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background: #0d1a16;
+    height: 6px;
+    border-radius: 3px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #1a3a2e;
+    border-radius: 3px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #34d399;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* ── Footer Status Bar ── */
+QFrame#statusBar {
+    background-color: rgba(13, 26, 22, 0.95);
+    border-top: 1px solid #1a3a2e;
+    border-radius: 0px;
+}
+
+QLabel#statusOk {
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 10px;
+    font-weight: 700;
+    color: #34d399;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    background-color: rgba(52, 211, 153, 0.1);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    border-radius: 4px;
+}
+
+QLabel#statusWarn {
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 10px;
+    font-weight: 700;
+    color: #fbbf24;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    background-color: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    border-radius: 4px;
+}
+
+QLabel#statusErr {
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 10px;
+    font-weight: 700;
+    color: #fb7185;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    background-color: rgba(251, 113, 133, 0.1);
+    border: 1px solid rgba(251, 113, 133, 0.3);
+    border-radius: 4px;
+}
+
+/* ── List Widget (QR History) ── */
+QListWidget {
+    background-color: #080f0d;
+    border: 1px solid #1a3a2e;
+    border-radius: 8px;
+    padding: 4px;
+    font-family: "JetBrains Mono", "Courier New", monospace;
+    font-size: 10px;
+    color: #6b8f82;
+}
+
+QListWidget::item {
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+QListWidget::item:selected {
+    background-color: #1a3a2e;
+    color: #34d399;
+}
+
+QListWidget::item:hover {
+    background-color: #122a22;
+}
+
+/* ── Separator ── */
+QFrame[frameShape="4"],
+QFrame[frameShape="5"] {
+    color: #1a3a2e;
+    background-color: #1a3a2e;
+}
+
+/* ── Tooltip ── */
+QToolTip {
+    background-color: #0d1a16;
+    color: #d1fae5;
+    border: 1px solid #34d399;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 11px;
+}
