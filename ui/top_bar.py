@@ -13,7 +13,7 @@ class TopBar(QFrame):
     def __init__(
         self,
         team_name: str = "TEAM ROV",
-        university: str = "Universitas Indonesia",
+        university: str = "Universitas Diponegoro",
         parent=None,
     ):
         super().__init__(parent)

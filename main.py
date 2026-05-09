@@ -30,7 +30,7 @@ from PyQt6.QtWidgets import (
 
 # ── Config ────────────────────────────────────────────────────────
 TEAM_NAME  = "TEAM ROV"
-UNIVERSITY = "Universitas Indonesia"
+UNIVERSITY = "Universitas Diponegoro"
 
 
 # ── Stylesheet loader ─────────────────────────────────────────────
@@ -289,12 +289,13 @@ def main():
         # Fade out splash
         effect = QGraphicsOpacityEffect(splash)
         splash.setGraphicsEffect(effect)
-        anim = QPropertyAnimation(effect, b"opacity")
-        anim.setDuration(400)
-        anim.setStartValue(1.0)
-        anim.setEndValue(0.0)
-        anim.finished.connect(splash.close)
-        anim.start()
+        splash._fade_anim = QPropertyAnimation(effect, b"opacity")
+        splash._fade_anim.setDuration(400)
+        splash._fade_anim.setStartValue(1.0)
+        splash._fade_anim.setEndValue(0.0)
+        splash._fade_anim.finished.connect(splash.close)
+        splash._fade_anim.finished.connect(splash.deleteLater)
+        splash._fade_anim.start()
 
         _dashboard.show()
 
